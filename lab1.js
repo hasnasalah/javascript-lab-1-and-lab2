@@ -26,25 +26,21 @@ formatFullName("hasna","ben jillali");
 
 
 
-function calculateTotalCost(price,quantity,taxRate){
- if (
-    typeof price !== 'number' 
-    || typeof quantity !== 'number'
-    || typeof taxRate !== 'number'
-    || price<0 
-    || quantity<0 
-    || taxRate<0 ){
-  return console.log("Invalid input");
- }
+// function calculateTotalCost(price,quantity,taxRate){
+//  if (
+//     typeof price !== 'number' 
+//     || typeof quantity !== 'number'
+//     || typeof taxRate !== 'number'
+//     || price<0 
+//     || quantity<0 
+//     || taxRate<0 ){
+//   return console.log("Invalid input");
+//  }
 
-  let   totalCost = (price * quantity) * (1 + taxRate)
-       return console.log(totalCost);
+//   let   totalCost = (price * quantity) * (1 + taxRate)
+//        return console.log(totalCost);
     
-}
-calculateTotalCost("","","");
-calculateTotalCost(1,3,0.1);
-calculateTotalCost(-1,0,-8);
-
+// }
 
 // Task 3: Functions with Conditional Logic
 // Write a function called checkEligibility that takes two parameters: age and isEmployed. 
@@ -78,9 +74,11 @@ function calculateTotalCostWithDiscount2(price,quantity,taxRate,discount){
     typeof price !== 'number' 
     || typeof quantity !== 'number'
     || typeof taxRate !== 'number'
+    ||typeof discount !== 'number'
     || price<0 
     || quantity<0 
-    || taxRate<0 ){
+    || taxRate<0 
+    || discount<0){
   return console.log("Invalid input");
  }
  let totalCostBeforeTax= (price * quantity);
@@ -94,6 +92,7 @@ function calculateTotalCostWithDiscount2(price,quantity,taxRate,discount){
        return console.log( totalCostWithoutDiscount);
     
 }
+  calculateTotalCost("","","",0);
 // validate the method with 0 discount 
 calculateTotalCostWithDiscount2(25,5,0.07,0)
 // validate the method with 10 discount 
