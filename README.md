@@ -24,5 +24,5 @@ Refactoring made my code cleaner and easier to understand. When I refactored the
 ## Run the code
   Clone the repository:  
    using bash
-   git clone https://github.com/hasnasalah/lab-2-js
+   git clone https://github.com/hasnasalah/javascript-lab-1 
 
