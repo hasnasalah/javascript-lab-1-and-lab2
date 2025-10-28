@@ -19,6 +19,7 @@ return console.log(fullName)
 }
 formatFullName("","hasna");//checking if name is not empty
 formatFullName("hasna","ben jillali"); 
+
 // Task 2: Mathematical Operations with Multiple Parameters
 // Write a function called calculateTotalCost that takes three parameters: price, quantity, and taxRate.
 // The function should calculate the total cost of items, including tax. Use the formula: totalCost = (price * quantity) * (1 + taxRate).
@@ -64,12 +65,13 @@ function  checkEligibility(age,isEmployed){
 checkEligibility(16,true)
 checkEligibility(50,true)
 checkEligibility(20,false)
+
 // Task 4: Refactoring for Reusability
 // Refactor the calculateTotalCost function from Task 2 to include an optional discount parameter. 
 // If the discount is provided, the function should subtract the discount from the total cost before applying tax.
 // If no discount is provided, calculate the total cost as before.
 
-function calculateTotalCostWithDiscount2(price,quantity,taxRate,discount){
+function calculateTotalCostWithDiscount(price,quantity,taxRate,discount){
  if (
     typeof price !== 'number' 
     || typeof quantity !== 'number'
@@ -94,6 +96,6 @@ function calculateTotalCostWithDiscount2(price,quantity,taxRate,discount){
 }
   calculateTotalCost("","","",0);
 // validate the method with 0 discount 
-calculateTotalCostWithDiscount2(25,5,0.07,0)
-// validate the method with 10 discount 
-calculateTotalCostWithDiscount2(25,5,0.07,10)
+calculateTotalCostWithDiscount(25,5,0.07,0)
+// validate the method with 10% discount 
+calculateTotalCostWithDiscount(25,5,0.07,10)
